@@ -38,7 +38,7 @@
     "cssnano": "^9.9.0",
     "cssnano-preset-advanced": "^10.0.0",
     "daisyui": "^4.12.24",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "eslint-config-prettier": "^10.1.9",
     "eslint-import-resolver-alias": "^1.1.2",
     "eslint-plugin-import": "^2.32.0",
