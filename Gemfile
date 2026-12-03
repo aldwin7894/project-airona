@@ -37,7 +37,7 @@ gem "bootsnap", require: false
 gem "ostruct", "~> 0.6.2", require: false
 gem "rack-cors", "~> 3.0", require: "rack/cors"
 gem "jwt", "~> 3.3"
-gem "httparty", "~> 0.24.3"
+gem "httparty", "~> 0.25.1"
 gem "json", "~> 3.1.0"
 
 group :development, :test do
