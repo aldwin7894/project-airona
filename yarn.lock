@@ -48,6 +48,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@colordx/core@npm:^7.5.0":
+  version: 7.5.0
+  resolution: "@colordx/core@npm:7.5.0"
+  checksum: 10/ee871670c15a71c0ba4ab0b7dabbff4b1f45349f5b4bc53380511c6b71d613346d6a241485f5297f362b48a78cac1c7616fd499902874685deb87627db0666bb
+  languageName: node
+  linkType: hard
+
 "@csstools/cascade-layer-name-parser@npm:^3.0.3":
   version: 3.0.3
   resolution: "@csstools/cascade-layer-name-parser@npm:3.0.3"
@@ -2287,18 +2294,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cssnano@npm:^9.9.0":
-  version: 9.9.0
-  resolution: "cssnano@npm:9.9.0"
+"cssnano@npm:^10.0.0":
+  version: 10.0.0
+  resolution: "cssnano@npm:10.0.0"
   dependencies:
-    "@colordx/core": "npm:^7.3.0"
-    "@csstools/css-tokenizer": "npm:^4.0.2"
-    browserslist: "npm:^4.29.3"
-    caniuse-api: "npm:^4.0.0"
-    postcss-calc: "npm:^11.2.2"
+    "@colordx/core": "npm:^7.5.0"
+    "@csstools/css-tokenizer": "npm:^4.0.3"
+    browserslist: "npm:^4.29.6"
+    caniuse-lite: "npm:^1.0.30001828"
+    postcss-calc: "npm:^11.3.0"
   peerDependencies:
     postcss: ^8.5.29
-  checksum: 10/4849a00c75e832891d74fb8637d5c232694e6694aec5382ad80156526c35657a8f50d1ab3a1975039910a464e4e133e1e598c098f934e09e7799b8ea753fd8d3
+  checksum: 10/3c526208c9c603ea26bb6b4088bf61e3bc9a771c280d188e72d68fd7b4258297ce557985b16f86476be880d00d8fc451fb7e29f029b049609366d0c20e01424e
   languageName: node
   linkType: hard
 
@@ -4363,6 +4370,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"postcss-calc@npm:^11.3.0":
+  version: 11.3.0
+  resolution: "postcss-calc@npm:11.3.0"
+  dependencies:
+    "@csstools/css-tokenizer": "npm:^4.0.2"
+  peerDependencies:
+    postcss: ^8.5.30
+  checksum: 10/1305531eff09a9eaa45f579543b57cd6e478d712ee89054979e40fbc7131cd150984390ec2cf2ea55e3e03e77e0e480ad081c9808bf589a177975d5ff95e00c0
+  languageName: node
+  linkType: hard
+
 "postcss-clamp@npm:^4.1.0":
   version: 4.1.0
   resolution: "postcss-clamp@npm:4.1.0"
@@ -5283,7 +5301,7 @@ __metadata:
     alpinejs: "npm:^3.17.5"
     autoprefixer: "npm:^10.7.1"
     chart.js: "npm:^4.6.2"
-    cssnano: "npm:^9.9.0"
+    cssnano: "npm:^10.0.0"
     cssnano-preset-advanced: "npm:^10.0.0"
     daisyui: "npm:^4.12.24"
     eslint: "npm:^10.16.0"

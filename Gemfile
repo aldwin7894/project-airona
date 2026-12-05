@@ -10,7 +10,7 @@ gem "puma", ">= 5.0"
 # use vite to build javascripts and assets
 gem "vite_rails", "~> 3.11"
 # Use mongodb
-gem "mongoid", "~> 9.1.1"
+gem "mongoid", "~> 9.1.3"
 gem "bson", "~> 5.2"
 # Use Redis adapter to run Action Cable in production
 gem "redis", "~> 6.0"
@@ -38,7 +38,7 @@ gem "ostruct", "~> 0.6.2", require: false
 gem "rack-cors", "~> 3.0", require: "rack/cors"
 gem "jwt", "~> 3.3"
 gem "httparty", "~> 0.25.1"
-gem "json", "~> 3.1.0"
+gem "json", "~> 3.2.0"
 
 group :development, :test do
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
