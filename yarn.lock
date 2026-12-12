@@ -2056,7 +2056,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"caniuse-lite@npm:^1.0.30001828":
+"caniuse-lite@npm:^1.0.30001828, caniuse-lite@npm:^1.0.30001829":
   version: 1.0.30001829
   resolution: "caniuse-lite@npm:1.0.30001829"
   checksum: 10/102183cc412ca790397dcd929f11c37b4b16d51dbaffee5e8d918dd72d6f3837146bbdb3835e249ff0f27c846cd986e37ad08d3fe8a61f3aa935bda165b9900d
@@ -2294,18 +2294,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cssnano@npm:^10.0.0":
-  version: 10.0.0
-  resolution: "cssnano@npm:10.0.0"
+"cssnano@npm:^10.0.1":
+  version: 10.0.1
+  resolution: "cssnano@npm:10.0.1"
   dependencies:
     "@colordx/core": "npm:^7.5.0"
     "@csstools/css-tokenizer": "npm:^4.0.3"
     browserslist: "npm:^4.29.6"
-    caniuse-lite: "npm:^1.0.30001828"
+    caniuse-lite: "npm:^1.0.30001829"
     postcss-calc: "npm:^11.3.0"
   peerDependencies:
-    postcss: ^8.5.29
-  checksum: 10/3c526208c9c603ea26bb6b4088bf61e3bc9a771c280d188e72d68fd7b4258297ce557985b16f86476be880d00d8fc451fb7e29f029b049609366d0c20e01424e
+    postcss: ^8.5.34
+  checksum: 10/ce4ed8dc54d86e647ca5ac53ad8fe962ff78fed9975d1af103fe7b3e3cfac7c2f8c9094c0d95dcb5b894b0d9d7940f78aec1b250b8c7fb4007287b9396f89dcc
   languageName: node
   linkType: hard
 
@@ -5301,7 +5301,7 @@ __metadata:
     alpinejs: "npm:^3.17.5"
     autoprefixer: "npm:^10.7.1"
     chart.js: "npm:^4.6.2"
-    cssnano: "npm:^10.0.0"
+    cssnano: "npm:^10.0.1"
     cssnano-preset-advanced: "npm:^10.0.0"
     daisyui: "npm:^4.12.24"
     eslint: "npm:^10.16.0"
