@@ -13,11 +13,11 @@ gem "vite_rails", "~> 3.11"
 gem "mongoid", "~> 9.1.3"
 gem "bson", "~> 5.2"
 # Use Redis adapter to run Action Cable in production
-gem "redis", "~> 6.0"
+gem "redis", "~> 6.1"
 
 gem "devise", "~> 5.0"
 gem "dotenv", "~> 3.2.0"
-gem "lograge", "~> 0.15.1"
+gem "lograge", "~> 0.16.0"
 gem "logstash-event", "~> 1.2"
 gem "httplog", "~> 1.8"
 gem "responders", "~> 3.2"
