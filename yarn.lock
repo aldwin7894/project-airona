@@ -1654,12 +1654,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"alpinejs@npm:^3.17.5":
-  version: 3.17.5
-  resolution: "alpinejs@npm:3.17.5"
+"alpinejs@npm:^3.17.6":
+  version: 3.17.6
+  resolution: "alpinejs@npm:3.17.6"
   dependencies:
     "@vue/reactivity": "npm:~3.5.40"
-  checksum: 10/023264e41f7839b2e0b555944b93888a53c494db66d690b01a71f1f0bdb2a3724930fc72d8c5c4bc75dd1d5a44284d9a6b2062787b55d38e8764076a3a7cefc2
+  checksum: 10/6ef21a046ed649c22db433dfc4d88aa352967c7893addccdeb28b3fdf068e1e65aa8c03efb12d2d0d02c3185c4ca0edb720ba95530bce943aa2a8bc727dae26f
   languageName: node
   linkType: hard
 
@@ -5287,7 +5287,7 @@ __metadata:
     "@tailwindcss/typography": "npm:^0.5.20"
     "@types/node": "npm:^26.6.11"
     "@typescript-eslint/parser": "npm:^8.74.0"
-    alpinejs: "npm:^3.17.5"
+    alpinejs: "npm:^3.17.6"
     autoprefixer: "npm:^10.7.1"
     chart.js: "npm:^4.6.2"
     cssnano: "npm:^10.0.1"
