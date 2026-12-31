@@ -330,13 +330,13 @@ GEM
       logger (~> 1.4)
       rubyzip (>= 1.2.2, < 4.0)
       websocket (~> 1.0)
-    sorbet (0.6.13812)
-      sorbet-static (= 0.6.13812)
-    sorbet-runtime (0.6.13812)
-    sorbet-static (0.6.13812-x86_64-linux)
-    sorbet-static-and-runtime (0.6.13812)
-      sorbet (= 0.6.13812)
-      sorbet-runtime (= 0.6.13812)
+    sorbet (0.6.13819)
+      sorbet-static (= 0.6.13819)
+    sorbet-runtime (0.6.13819)
+    sorbet-static (0.6.13819-x86_64-linux)
+    sorbet-static-and-runtime (0.6.13819)
+      sorbet (= 0.6.13819)
+      sorbet-runtime (= 0.6.13819)
     spoom (1.8.14)
       erubi (>= 1.10.0)
       prism (>= 0.28.0)
@@ -549,10 +549,10 @@ CHECKSUMS
   rubyzip (3.7.1) sha256=483aa0f698822a290c0edf2aee6f41bc80870878cb5cd74af03b48d006c85e9e
   securerandom (0.4.1) sha256=cc5193d414a4341b6e225f0cb4446aceca8e50d5e1888743fac16987638ea0b1
   selenium-webdriver (4.55.0) sha256=aa6eb3fc868e06fb34b0e754077090c80bef2e5e9c2f05e052b6dbbc42f47124
-  sorbet (0.6.13812) sha256=8a0db701ea9fc68e769a45290d3fce28ae2bbf1cb92e213c6e6d96b26013b499
-  sorbet-runtime (0.6.13812) sha256=023ffc2456a0605d5fb5a73c0192dde810e81d59e1ed3e1f859ec7d61f0fd17a
-  sorbet-static (0.6.13812-x86_64-linux) sha256=fee9daac6f19ddfac78cd3e5ca35d679ba44730d8812137dc601d0f73fe738fb
-  sorbet-static-and-runtime (0.6.13812) sha256=b789d5b2b9f9218c3e74bef0608b788587c58952dde814477b95400efc94c4cb
+  sorbet (0.6.13819) sha256=ae6e4055a5c3b7974a8cf0399fbe8b05e304f5a97dd383976048629a2d8319c1
+  sorbet-runtime (0.6.13819) sha256=4037881dd98d02777d986a6b5ff5abb8c29a0841519a26ff2d6a7e6beea9b30a
+  sorbet-static (0.6.13819-x86_64-linux) sha256=364c62d16787c54281ecbab8ad79a68cf038400bf84cba1e7a6fdcd9c5b6b37b
+  sorbet-static-and-runtime (0.6.13819) sha256=6d0421a4bfb4f0bc308786f9bd244d961a68f7c6f53fb30c82313c3c2c72299d
   spoom (1.8.14) sha256=7527a38ec7ea908f1bf98ec261130084d68e17c086775ddd17976f44db2d0953
   syntax_tree (6.3.0) sha256=56e25a9692c798ec94c5442fe94c5e94af76bef91edc8bb02052cbdecf35f13d
   tapioca (0.20.0) sha256=b375ed7bf51d2c86c09543eafedd0de85513634187c0f7a062615af8bb9347a0
