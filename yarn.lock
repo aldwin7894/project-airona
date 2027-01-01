@@ -48,10 +48,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@colordx/core@npm:^7.6.0":
-  version: 7.6.0
-  resolution: "@colordx/core@npm:7.6.0"
-  checksum: 10/adba31e1726a944bf314d78d822374bbe8770ac77eaff2b49aa6726c9d3c61c3fb0a685f3f622db84ce02b349903654b7b13b85972b5ed89b0eb7729fbe7b436
+"@colordx/core@npm:^7.6.1":
+  version: 7.6.1
+  resolution: "@colordx/core@npm:7.6.1"
+  checksum: 10/2685a4d54aec424d80c958b17f681618ce7fb3c9d66324df114fe0d23aabff530bf07de518e0b4b7825cfb4e2dfe7a5797149f882acd7b2a87a3bcc13139687a
   languageName: node
   linkType: hard
 
@@ -1934,6 +1934,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"baseline-browser-mapping@npm:^2.11.45":
+  version: 2.11.46
+  resolution: "baseline-browser-mapping@npm:2.11.46"
+  bin:
+    baseline-browser-mapping: dist/cli.cjs
+  checksum: 10/d5d991a878605d4c42f8f69de88ce5233e8c1c75688ddc2df2764d31655c0e39ff258a068eb378a16445ea743e43cf9481ca987a57eb72e7302a784c72109c0d
+  languageName: node
+  linkType: hard
+
 "binary-extensions@npm:^2.0.0":
   version: 2.3.0
   resolution: "binary-extensions@npm:2.3.0"
@@ -2002,6 +2011,21 @@ __metadata:
   bin:
     browserslist: cli.js
   checksum: 10/4c3e198b6dc6a3660f6e92dbe6db9391d7d8d768a88c7c0520c7598421fdcb197afdb61b6e9e440ad155c5985b0937808aaa95b9a7a3486bc46b65edba0e9848
+  languageName: node
+  linkType: hard
+
+"browserslist@npm:^4.30.0":
+  version: 4.30.0
+  resolution: "browserslist@npm:4.30.0"
+  dependencies:
+    baseline-browser-mapping: "npm:^2.11.45"
+    caniuse-lite: "npm:^1.0.30001835"
+    electron-to-chromium: "npm:^1.5.513"
+    node-releases: "npm:^2.0.70"
+    update-browserslist-db: "npm:^1.4.0"
+  bin:
+    browserslist: cli.js
+  checksum: 10/6739a26856373dffa4960e9ce0f980b4928d225a4b7cf19537e6b91ed0ea390d7927234419886aecc003fd4350ec1f18280504c244977bd851bf6b58b3aa0e39
   languageName: node
   linkType: hard
 
@@ -2349,18 +2373,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cssnano@npm:^10.2.0":
-  version: 10.2.0
-  resolution: "cssnano@npm:10.2.0"
+"cssnano@npm:^10.3.0":
+  version: 10.3.0
+  resolution: "cssnano@npm:10.3.0"
   dependencies:
-    "@colordx/core": "npm:^7.6.0"
+    "@colordx/core": "npm:^7.6.1"
     "@csstools/css-tokenizer": "npm:^4.0.3"
-    browserslist: "npm:^4.29.6"
+    browserslist: "npm:^4.30.0"
     caniuse-lite: "npm:^1.0.30001835"
-    postcss-calc: "npm:^11.3.0"
+    postcss-calc: "npm:^11.3.2"
   peerDependencies:
     postcss: ^8.5.35
-  checksum: 10/4930f95bfecb57b4f9a245d4f9cb1bab9866155ae770e17717160b14592963a8e37cf170ca8b78c960c5518e6ee1b5dd9b5a9b28ea272c29f8146ab65b1bf007
+  checksum: 10/d8128807f7e1c4e8bf5f2bb73ac4c3afe06c16a9b5aba77454c4847941472d502babdc9d2fe78019b0ea0c3a344df6d8b5d5804b9178940afdc1c49cd6637d6d
   languageName: node
   linkType: hard
 
@@ -2549,6 +2573,13 @@ __metadata:
   version: 1.5.491
   resolution: "electron-to-chromium@npm:1.5.491"
   checksum: 10/049c3b9251aadfa7628fc942c06c4a1b24ba7463cc2151fe876a830f43729fc9cf9dea6ef4fc840a0aebff30a9c927ec58e95858b607342d7a3483ada8cc4400
+  languageName: node
+  linkType: hard
+
+"electron-to-chromium@npm:^1.5.513":
+  version: 1.5.515
+  resolution: "electron-to-chromium@npm:1.5.515"
+  checksum: 10/824dccf649b83983d9d18b405c2905adcfba0b0c5f96472037c8d298d70b414603f13c03d6313a01a9fb486dca7b39a915b169631a92e541f422242234417347
   languageName: node
   linkType: hard
 
@@ -4090,6 +4121,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"node-releases@npm:^2.0.70":
+  version: 2.0.71
+  resolution: "node-releases@npm:2.0.71"
+  checksum: 10/bf23647a2fd5bdd0d16ff512ee3c7c39530b05fe20c0adce2e063f6bc465f290b881d1b81d32d4c4b4de5f421e709e046ac5943b8d7d6bc636667ea85424b2e8
+  languageName: node
+  linkType: hard
+
 "nopt@npm:^10.0.0":
   version: 10.0.1
   resolution: "nopt@npm:10.0.1"
@@ -4378,14 +4416,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss-calc@npm:^11.3.0":
-  version: 11.3.0
-  resolution: "postcss-calc@npm:11.3.0"
+"postcss-calc@npm:^11.3.2":
+  version: 11.3.3
+  resolution: "postcss-calc@npm:11.3.3"
   dependencies:
-    "@csstools/css-tokenizer": "npm:^4.0.2"
+    "@csstools/css-tokenizer": "npm:^4.0.3"
   peerDependencies:
-    postcss: ^8.5.30
-  checksum: 10/1305531eff09a9eaa45f579543b57cd6e478d712ee89054979e40fbc7131cd150984390ec2cf2ea55e3e03e77e0e480ad081c9808bf589a177975d5ff95e00c0
+    postcss: ^8.5.35
+  checksum: 10/3d7341cf8c84e8db2e13a3a3aef83b3dcec8168f2864d9322a841187619a4a1aae906d0cd551278c6d99e52601c86613e16a523875d4aa008bf62f0ba36d98fb
   languageName: node
   linkType: hard
 
@@ -5298,7 +5336,7 @@ __metadata:
     alpinejs: "npm:^3.17.6"
     autoprefixer: "npm:^10.7.1"
     chart.js: "npm:^4.6.3"
-    cssnano: "npm:^10.2.0"
+    cssnano: "npm:^10.3.0"
     cssnano-preset-advanced: "npm:^10.0.0"
     daisyui: "npm:^4.12.24"
     eslint: "npm:^10.17.0"
